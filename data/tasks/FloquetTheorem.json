@@ -1,0 +1,14 @@
+{
+  "slug": "FloquetTheorem",
+  "issue": "TuriMath/floquet-theorem#1",
+  "tier": 3,
+  "source": "Floquet (1883); Wikipedia 'Floquet theory'; Chicone, ODEs with Applications, §2.4",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["ODE_solution_unique_univ", "NormedSpace.exp_add_of_commute", "Matrix.exp_add_of_commute", "NormedSpace.map_exp", "HasStrictFDerivAt.map_nhds_eq_of_surj", "NormedSpace.hasStrictFDerivAt_exp_zero", "Matrix.finite_spectrum", "Set.Countable.isPathConnected_compl_of_one_lt_rank", "IsPreconnected.subset_left_of_subset_union", "Subalgebra.centralizer", "Matrix.exists_mulVec_eq_zero_iff", "Function.Periodic.isBounded_of_continuous"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Mathlib has no matrix logarithm. Real log of M^2 (M real invertible) is obtained as follows: take a complex log L of M that lies in the double centralizer Z of M (exp is onto the unit group of the commutative Banach algebra Z: exp(Z) is clopen along the path z -> (1-z)I + zM through units, ℂ minus finitely many points being connected). Then L and its conjugate commute, so exp(L + conj L) = M * M, and L + conj L = 2 Re L is real. Invertibility of phi(t) via ODE uniqueness (A periodic and continuous hence bounded); phi(t+T) = phi(t) * monodromy because shifted columns lie in the span of the columns."
+}
